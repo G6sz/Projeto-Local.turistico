@@ -2,31 +2,64 @@
   margin: 0%;
   padding: 0%;
 }
+:root{
+  font-family: "Open Sans", sans-serif;
 
+}
 #page{
+  padding: 4%;
+  box-sizing: border-box;
+  border-radius: 26px;
   width: 70%;
-  margin: 70px auto 40px auto;
+  margin: 10px auto auto auto;
+  background-color: aliceblue;
+}
+
+body{
+  background-image: url(assets/bg.jpeg);
+  background-size: cover;
+  background-color: aqua;
+}
+.tittle-page h1{
+  margin: 8px 0px 40px;
+}
+
+.tittle-page img + p{
+  padding: 10px;
+  text-align: center;
+  margin-bottom: 40px;
+  line-height: 20px;
+}
+
+.headline{
+  color: red;
+}
+
+.description h2{
+  margin-top: 10px;
+  margin-bottom: 30px;
 }
 
 .introImg{
   border-radius: 16px;
-  width: 50%;
+  width: 100%;
+  margin-left: 10px;
 }
 
 .cristo-redentor{
-  width: 50%;
   border-radius: 16px;
+  width: 100%;
 }
 
 .pao-de-acucar{
-  width: 50%;
   border-radius: 16px;
+  width: 100%;
 }
 
 
 .pedra-gavea{
-  width: 50%;
   border-radius: 16px;
+  width: 100%;
 }
 
 footer{
