@@ -59,7 +59,6 @@ ul{
   margin: 0px 0px 64px;
 }
 
-
 .introImg{
   border-radius: 16px;
   width: 100%;
@@ -92,6 +91,11 @@ hr{
   margin-bottom: 45px;
   margin: 45px 0px 45px;
 }
+ .read-more{
+  display: inline-block;
+  margin: 0px 0px 30px;
+  color: rgb(22, 24, 185);
+ }
 
 footer{
   text-align: center;
